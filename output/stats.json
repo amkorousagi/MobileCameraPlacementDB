@@ -1,50 +1,50 @@
 {
-  "catalog_total": 42423,
+  "catalog_total": 43278,
   "by_platform": {
-    "iOS": 175,
-    "Android": 42248
+    "iOS": 181,
+    "Android": 43097
   },
   "by_position": {
-    "TOP": 42188,
-    "RIGHT": 235,
+    "TOP": 43028,
+    "RIGHT": 250,
     "LEFT": 0
   },
   "by_position_pct": {
-    "TOP": 99.45,
-    "RIGHT": 0.55,
+    "TOP": 99.42,
+    "RIGHT": 0.58,
     "LEFT": 0.0
   },
   "by_platform_position": {
     "iOS": {
       "RIGHT": 24,
-      "TOP": 151
+      "TOP": 157
     },
     "Android": {
-      "RIGHT": 211,
-      "TOP": 42037
+      "RIGHT": 226,
+      "TOP": 42871
     }
   },
   "sources": {
     "ios": {
       "source": "AppleDB (api.appledb.dev/device/main.json.gz)",
       "skipped_unreleased": 9,
-      "skipped_watch": 60,
-      "skipped_apple_tv": 11,
+      "skipped_watch": 65,
+      "skipped_apple_tv": 12,
       "skipped_vision": 2,
-      "mapped_iphone": 63,
-      "mapped_ipad": 105,
+      "mapped_iphone": 67,
+      "mapped_ipad": 107,
       "mapped_ipod": 7,
-      "mapped_total": 175
+      "mapped_total": 181
     },
     "android": {
       "source": "Google Play certified devices (androidtrackers by_model.json, daily mirror of official CSV)",
       "skipped_empty_name": 820,
-      "skipped_non_mobile": 1019,
-      "mapped": 42248,
-      "mapped_phones": 38648,
-      "mapped_tablets": 3600,
-      "mapped_pct": 95.83,
-      "source_keys": 44087
+      "skipped_non_mobile": 1073,
+      "mapped": 43089,
+      "mapped_phones": 39415,
+      "mapped_tablets": 3674,
+      "mapped_pct": 95.79,
+      "source_keys": 44982
     }
   },
   "ipad_by_release_year": {
@@ -124,9 +124,9 @@
       "TOP": 0
     },
     "2026": {
-      "total": 4,
+      "total": 6,
       "RIGHT": 4,
-      "TOP": 0
+      "TOP": 2
     }
   }
 }
